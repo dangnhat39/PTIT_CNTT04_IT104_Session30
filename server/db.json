@@ -1,0 +1,74 @@
+{
+  "Todo": [
+    {
+      "id": 1,
+      "name": "Quét nhà",
+      "isCompled": false
+    },
+    {
+      "id": 2,
+      "name": "Giặt quần áo",
+      "isCompled": true
+    },
+    {
+      "id": 3,
+      "name": "Nấu cơm",
+      "isCompled": false
+    },
+    {
+      "id": 4,
+      "name": "Đi chơi",
+      "isCompled": false
+    },
+    {
+      "id": 5,
+      "name": "Học bài",
+      "isCompled": true
+    },
+    {
+      "name": "học bài 2",
+      "isCompled": false,
+      "id": 6
+    },
+    {
+      "name": "học bài 3",
+      "isCompled": false,
+      "id": 7
+    },
+    {
+      "name": "học bài 5",
+      "isCompled": false,
+      "id": 8
+    },
+    {
+      "name": "học bài 6",
+      "isCompled": false,
+      "id": 9
+    },
+    {
+      "name": "học bài 10",
+      "isCompled": false,
+      "id": 10
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "an",
+      "email": "an@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 2,
+      "name": "nhung",
+      "email": "nhung@gmail.com",
+      "age": 20
+    },
+    {
+      "id": 3,
+      "name": "hoa",
+      "email": "hoa@gmail.com",
+      "age": 25
+    }
+  ]
+}
